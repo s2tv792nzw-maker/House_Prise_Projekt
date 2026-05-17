@@ -1,0 +1,33 @@
+# House Price Prediction
+
+This project analyzes and predicts house prices using the California Housing dataset.
+
+## Goal
+The goal is to predict house prices based on features such as income, house age, number of rooms, population, and location.
+
+## Tools
+- Python
+- Pandas
+- Matplotlib
+- Scikit-learn
+
+## Steps
+1. Load the California Housing dataset
+2. Explore the dataset
+3. Visualize house price distribution
+4. Analyze feature correlation
+5. Train a Linear Regression model
+6. Train a Random Forest model
+7. Compare model performance
+8. Predict the price of a new house
+
+## Results
+- Linear Regression R² Score: 0.57
+- Random Forest R² Score: 0.80
+- Random Forest MAE: 0.33
+
+## Key Finding
+The most important feature for predicting house prices is `MedInc`, which represents the median income of the area.
+
+## Conclusion
+Random Forest performed better than Linear Regression and achieved a stronger prediction result.
